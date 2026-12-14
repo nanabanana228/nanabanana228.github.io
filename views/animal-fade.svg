@@ -1,0 +1,16 @@
+<svg width="100%" height="100%" viewBox="0 0 757 505" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="757" height="504" fill="url(#pattern0_1398_234)"/>
+<rect id="topLayer" width="757" height="505" transform="matrix(-1 0 0 1 757 0)" fill="url(#pattern1_1398_234)" opacity="0.4">
+  <animate attributeName="opacity" values="0.4;1;0.4" keyTimes="0;0.5;1" dur="5.333s" repeatCount="indefinite" calcMode="linear"/>
+</rect>
+<defs>
+<pattern id="pattern0_1398_234" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_1398_234" transform="matrix(0.000282247 0 0 0.00042393 0 -0.000661376)"/>
+</pattern>
+<pattern id="pattern1_1398_234" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image1_1398_234" transform="matrix(0.000282433 0 0 0.00042337 -0.000330251 0)"/>
+</pattern>
+<image id="image0_1398_234" width="3543" height="2362" preserveAspectRatio="none" xlink:href="../assets/optimized/844a69e75a07123cbfbb2346.webp"/>
+<image id="image1_1398_234" width="3543" height="2362" preserveAspectRatio="none" xlink:href="../assets/optimized/6fa2e347ed437674980e7676.webp"/>
+</defs>
+</svg>
